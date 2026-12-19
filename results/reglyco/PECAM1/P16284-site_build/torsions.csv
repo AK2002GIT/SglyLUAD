@@ -1,0 +1,3 @@
+domain,origin,stage,frame,glycan_index,glycan,site,branch_path,linkage,phi_degrees,psi_degrees,omega_degrees,population_percentile,assessment,selected_population,selected_phi_component,selected_psi_component,involved_atoms,policy_version,angle_convention
+attachment,accepted,Build,,1,,{"chain":"A" "insertion_code":null "number":84},,A:84:attachment,-87.56001422019601,178.4657093413764,,,allowed,,1,3,A:84:protein;A:84:glycan,glycoshape-attachment-vmm-v2,
+attachment,accepted,Build,,2,,{"chain":"A" "insertion_code":null "number":453},,A:453:attachment,-97.476917,179.427777,,,allowed,,0,3,A:453:protein;A:453:glycan,glycoshape-attachment-vmm-v2,

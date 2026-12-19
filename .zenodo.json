@@ -1,0 +1,16 @@
+{
+  "title": "SglyLUAD: analysis code, supplementary tables and glycan models for \"Separating glycoform change from protein abundance in lung adenocarcinoma: a site-level glycoproteomic reanalysis of the CPTAC cohort\"",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Analysis code (R and Python), Supplementary Tables S1 to S28 and the Re-Glyco glycan models for the article <em>Separating glycoform change from protein abundance in lung adenocarcinoma: a site-level glycoproteomic reanalysis of the CPTAC cohort</em> (A. Balasundar, 2026). Intact glycopeptide, protein, RNA and phosphosite data of the CPTAC lung adenocarcinoma cohort (110 tumours, 101 adjacent normal lung samples) are reanalysed at glycoform and glycosite level, on unadjusted values and after adjustment for protein abundance, with pre-specified labels, null and planted-effect controls, and a test of AlphaFold structural features against abundance for ranking the changed sites. The scripts reproduce every result, table and figure of the article from the public files listed in data/README_data.md; each script header holds its dated pre-specification. See README.md for the run order. Code: MIT licence; supplementary tables and glycan models: CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Balasundar, Anishkiran", "affiliation": "Independent Researcher, Kanyakumari district, Tamil Nadu, India", "orcid": "0009-0007-7056-5356"}
+  ],
+  "keywords": ["N-glycosylation", "glycoproteomics", "intact glycopeptides", "lung adenocarcinoma", "CPTAC", "protein abundance adjustment", "glycosite structure", "AlphaFold", "equivalence testing", "pre-specified analysis"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24184204", "relation": "references", "resource_type": "software"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}

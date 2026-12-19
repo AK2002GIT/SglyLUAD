@@ -1,0 +1,12 @@
+GlycoShape dataset attribution
+Policy version: glycoshape-ce-dataset-access-v1
+Licensing details: https://glycoshape.org/licensing
+
+Source conformer datasets used by this ReGlyco run:
+  GS00066 (Level 1): CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Research-output permission: glycoshape-research-output-v1 (https://glycoshape.org/licensing#research-outputs).
+Resulting research structures may be shared non-commercially with attribution under that permission; redistribution of source conformer ensembles remains subject to their data licences.
+The input protein structure was supplied by the user; GlycoShape claims no ownership of that uploaded structure.
+
+Citation: Ives, C. M., Singh, O. et al. Restoring protein glycosylation with GlycoShape. Nature Methods (2024). https://doi.org/10.1038/s41592-024-02464-7

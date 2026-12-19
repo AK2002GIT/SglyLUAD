@@ -1,0 +1,97 @@
+{
+  "assignments": [
+    {
+      "anomer": "beta",
+      "evidence": "ECO:0000269 PubMed 19159218",
+      "excluded": false,
+      "existingGlycanId": null,
+      "existingGlycanResidues": [],
+      "glycanAsset": "glycans/GS00261-PDB-beta-L1.pdb",
+      "glycanId": "GS00261",
+      "id": "uniprot-0-95",
+      "level": 1,
+      "provenance": "uniprot",
+      "replaceExisting": false,
+      "residueName": "ASN",
+      "site": {
+        "chain": "A",
+        "insertionCode": null,
+        "model": 1,
+        "residueNumber": 95
+      },
+      "sourceDescription": "N-linked (GlcNAc...) asparagine",
+      "unresolved": false
+    }
+  ],
+  "createdAt": "2026-10-29T14:35:18.464Z",
+  "input": {
+    "asset": "protein.pdb",
+    "kind": "uniprot",
+    "label": "P08174.pdb",
+    "sha256": "90327da105e41f209c48d107bf6dc711f58c0309131a6c9210b1884391018e10",
+    "sourceId": "P08174",
+    "sourceUrl": "https://alphafold.ebi.ac.uk/files/AF-P08174-F1-model_v6.pdb"
+  },
+  "options": {
+    "calculateHotspots": true,
+    "calculateSasa": true,
+    "computeBackend": "auto",
+    "densityResolution": null,
+    "ensembleBurnInSteps": 250,
+    "ensembleBurnInSweeps": 250,
+    "ensembleFrames": 50,
+    "ensembleMhChains": 8,
+    "ensembleMode": null,
+    "ensembleTemperatureK": 300.0,
+    "ensembleThinningAccepted": 50,
+    "ensembleThinningSteps": 50,
+    "generations": 100,
+    "localRadius": 5.0,
+    "outputFormat": "PDB",
+    "populationSize": 128,
+    "postRelax": false,
+    "preMinimization": false,
+    "samplingTarget": null,
+    "saxsMode": "model",
+    "scanRotamers": false,
+    "scoringMode": "steric_prior",
+    "searchBudgetMode": "auto",
+    "seed": 26000003,
+    "useObc2": false
+  },
+  "parentJobId": null,
+  "profile": "public",
+  "resolvedSearchBudget": {
+    "autoCapGenerations": 500,
+    "autoCapPopulation": 256,
+    "capped": false,
+    "componentSizes": [
+      1
+    ],
+    "conformerCounts": [
+      5
+    ],
+    "generations": 100,
+    "graphEdges": 0,
+    "largestComponentSize": 1,
+    "maximumDegree": 0,
+    "populationSize": 128,
+    "requestedMode": "auto",
+    "requiredWork": 12928,
+    "rotamerCounts": [
+      1
+    ],
+    "siteCount": 1,
+    "sitePoseNeeds": [
+      20
+    ],
+    "terminationReason": null,
+    "totalBudget": 12928,
+    "version": "search_space_v1",
+    "vmmBasinCounts": [
+      16
+    ]
+  },
+  "schemaVersion": 1,
+  "workflow": "site_build"
+}

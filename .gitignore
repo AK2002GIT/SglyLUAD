@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+results/*
+!results/reglyco/
+!results/tables/
+results/tables/*
+!results/tables/19b_reglyco_filled_run1.tsv
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/

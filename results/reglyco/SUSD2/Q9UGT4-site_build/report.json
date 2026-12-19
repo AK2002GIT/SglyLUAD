@@ -1,0 +1,2207 @@
+{
+  "workflow": "site_build",
+  "title": "Site-by-site glycan build",
+  "summary": "Workflow completed successfully.",
+  "generatedAt": "2026-10-29T14:45:45.355Z",
+  "engineVersion": "0.2.4",
+  "inputSha256": "c7b35d96fa453a1ce138018cc7414d2f6029396190fa7c7a7820447eac23a88c",
+  "sites": [
+    {
+      "site": {
+        "model": 1,
+        "chain": "A",
+        "residueNumber": 162
+      },
+      "glycanId": "GS00094",
+      "status": "built",
+      "details": {
+        "clashPartners": [],
+        "conformerId": "model-5",
+        "phiWithinVmm95": true,
+        "psiWithinVmm95": true,
+        "stericScore": 1
+      }
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "findings": [],
+    "warnings": [],
+    "errors": []
+  },
+  "analysis": {
+    "attachmentObservations": [
+      {
+        "assessment": "allowed",
+        "clusterIndex": 4,
+        "clusterLevel": 1,
+        "conformerId": "model-5",
+        "domain": "attachment",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "A:162:protein",
+          "A:162:glycan"
+        ],
+        "linkage": "A:162:attachment",
+        "origin": "accepted",
+        "phiDegrees": -83.87016733137347,
+        "phiWithinVmm95": true,
+        "policyVersion": "glycoshape-attachment-vmm-v2",
+        "psiDegrees": 179.32351162897345,
+        "psiWithinVmm95": true,
+        "selectedPhiComponent": 0,
+        "selectedPsiComponent": 3,
+        "site": {
+          "chain": "A",
+          "insertion_code": null,
+          "number": 162
+        },
+        "stage": "Build"
+      }
+    ],
+    "clash_partners": [
+      []
+    ],
+    "clash_status": "clash_free",
+    "clusterDistributions": [
+      {
+        "branchPath": [
+          "BMA",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|BMA1-NAG4|[\"BMA\",\"1\",\"NAG\",\"4\"]",
+        "linkage": "BMA1-NAG4",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "GAL",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|GAL1-NAG4|[\"GAL\",\"1\",\"NAG\",\"4\"]",
+        "linkage": "GAL1-NAG4",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "MAN",
+          "1",
+          "BMA",
+          "3"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|MAN1-BMA3|[\"MAN\",\"1\",\"BMA\",\"3\"]",
+        "linkage": "MAN1-BMA3",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "MAN",
+          "1",
+          "BMA",
+          "6"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|MAN1-BMA6|[\"MAN\",\"1\",\"BMA\",\"6\"]",
+        "linkage": "MAN1-BMA6",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "MAN",
+          "1",
+          "MAN",
+          "3"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|MAN1-MAN3|[\"MAN\",\"1\",\"MAN\",\"3\"]",
+        "linkage": "MAN1-MAN3",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "MAN",
+          "1",
+          "MAN",
+          "6"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|MAN1-MAN6|[\"MAN\",\"1\",\"MAN\",\"6\"]",
+        "linkage": "MAN1-MAN6",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "NAG",
+          "1",
+          "MAN",
+          "2"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|NAG1-MAN2|[\"NAG\",\"1\",\"MAN\",\"2\"]",
+        "linkage": "NAG1-MAN2",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      },
+      {
+        "branchPath": [
+          "NAG",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "clusters": [],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1|NAG1-NAG4|[\"NAG\",\"1\",\"NAG\",\"4\"]",
+        "linkage": "NAG1-NAG4",
+        "site": "A:162",
+        "stage": "Build",
+        "unassignedFrames": 0
+      }
+    ],
+    "complete_output": true,
+    "compute": {
+      "actualBackend": "mixed",
+      "adapter": null,
+      "cpuEvaluations": 0,
+      "cpuSeconds": 0,
+      "fallbackReason": null,
+      "gpuEvaluations": 3183,
+      "gpuSeconds": 0.33386,
+      "initializationSeconds": 0,
+      "requested": "auto",
+      "stages": {
+        "sterics": {
+          "cpuEvaluations": 1,
+          "cpuSeconds": 0.00004,
+          "fallbackReason": null,
+          "gpuEvaluations": 3183,
+          "gpuSeconds": 0.33386,
+          "validationEvaluations": 0
+        }
+      }
+    },
+    "energy_cutoff_angstrom": 10,
+    "energy_diagnostics": {
+      "active_atoms": 0,
+      "active_residues": [],
+      "cache_hits": 0,
+      "energy_evaluations": 0,
+      "evaluation_seconds": 0,
+      "failed_evaluations": 0,
+      "minimizations": 0,
+      "neighbor_pairs": 0,
+      "steric_rejections": 0,
+      "topology_parameterizations": 0,
+      "topology_seconds": 0
+    },
+    "energy_evaluations": 0,
+    "generations": 15,
+    "glycanClusterDistributions": [
+      {
+        "clusters": [
+          {
+            "color": "#2D5E6B",
+            "differencePercentagePoints": -30.8019198080192,
+            "index": 0,
+            "observedFraction": 0,
+            "observedFrames": 0,
+            "referenceFraction": 0.308019198080192
+          },
+          {
+            "color": "#B07095",
+            "differencePercentagePoints": -22.292770722927706,
+            "index": 1,
+            "observedFraction": 0,
+            "observedFrames": 0,
+            "referenceFraction": 0.22292770722927707
+          },
+          {
+            "color": "#E2CE69",
+            "differencePercentagePoints": -20.335466453354666,
+            "index": 2,
+            "observedFraction": 0,
+            "observedFrames": 0,
+            "referenceFraction": 0.20335466453354667
+          },
+          {
+            "color": "#7CC9A9",
+            "differencePercentagePoints": -13.793620637936204,
+            "index": 3,
+            "observedFraction": 0,
+            "observedFrames": 0,
+            "referenceFraction": 0.13793620637936205
+          },
+          {
+            "color": "#D55D02",
+            "differencePercentagePoints": 87.22377762223778,
+            "index": 4,
+            "observedFraction": 1,
+            "observedFrames": 1,
+            "referenceFraction": 0.12776222377762225
+          }
+        ],
+        "frames": 1,
+        "glycanIndex": 1,
+        "key": "Build|A:162|1",
+        "site": "A:162",
+        "stage": "Build"
+      }
+    ],
+    "history": [
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6723981007352813,
+        "generation": 0,
+        "mean_score": 22.237263097549825
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6723981007352813,
+        "generation": 1,
+        "mean_score": 6.984291907436416
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 2,
+        "mean_score": 4.6004407802299045
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 3,
+        "mean_score": 5.839171334030594
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 4,
+        "mean_score": 4.006645497439962
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 5,
+        "mean_score": 1.8989441290690758
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 6,
+        "mean_score": 2.8218553547194056
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 7,
+        "mean_score": 2.8295255388753198
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.6050714403826079,
+        "generation": 8,
+        "mean_score": 2.477584144529891
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5979985929980638,
+        "generation": 9,
+        "mean_score": 3.4714102456520197
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5496189193147163,
+        "generation": 10,
+        "mean_score": 3.3406027634322024
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5496189193147163,
+        "generation": 11,
+        "mean_score": 2.76863612821895
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5496189193147163,
+        "generation": 12,
+        "mean_score": 1.7206091953097191
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5496189193147163,
+        "generation": 13,
+        "mean_score": 3.062438511638068
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5496189193147163,
+        "generation": 14,
+        "mean_score": 2.7096832985902717
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 15,
+        "mean_score": 4.473116602915217
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 16,
+        "mean_score": 5.027264792909807
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 17,
+        "mean_score": 2.898064394579916
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 18,
+        "mean_score": 1.9127261018043282
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 19,
+        "mean_score": 3.3404450386605085
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 20,
+        "mean_score": 3.0891437688048704
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 21,
+        "mean_score": 2.4815257334309875
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 22,
+        "mean_score": 2.8297982852437213
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 23,
+        "mean_score": 1.4260550660400688
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 24,
+        "mean_score": 2.5656121087739217
+      },
+      {
+        "best_energy_kcal_per_mol": null,
+        "best_score": 0.5451835924119433,
+        "generation": 25,
+        "mean_score": 2.431992862958951
+      }
+    ],
+    "interaction_coulomb_kcal_per_mol": null,
+    "interaction_energy_kcal_per_mol": null,
+    "interaction_vdw_kcal_per_mol": null,
+    "method": {
+      "attachmentVmmPolish": {
+        "accepted_moves": 0,
+        "applied": true,
+        "compatibility_algorithm": "arc_consistency_backtracking_v1",
+        "compatibility_attempts_per_site": [
+          0
+        ],
+        "compatibility_backtracks": 0,
+        "compatibility_checks": 0,
+        "compatibility_graph_edges": 0,
+        "compatibility_pool_expansions": 0,
+        "compatibility_pool_sizes": [],
+        "compatibility_pose_attempts": 0,
+        "compatibility_proposal_budget": 6464,
+        "compatibility_seeded_states": 0,
+        "evaluations": 3183,
+        "final_prior_score": 0.5451835924119433,
+        "first_feasible_score": 0.6723981007352813,
+        "geometry_cpu_evaluations": 1,
+        "geometry_cpu_seconds": 0.00004,
+        "geometry_gpu_evaluations": 3183,
+        "geometry_gpu_seconds": 0.33386,
+        "geometry_transform_seconds": 0.000715,
+        "prior_model": "conformer_population_x_attachment_vmm_v1",
+        "proposals": 180,
+        "score_after": 0.5451835924119433,
+        "score_before": 0.5451835924119433,
+        "search_budget": 12928,
+        "selection_policy": "joint_prior_v1",
+        "sites": [
+          {
+            "component_switched": false,
+            "final_phi_component": 0,
+            "final_psi_component": 3,
+            "original_phi_component": 0,
+            "original_psi_component": 3,
+            "proposals": 180,
+            "score_after": -1.5121051446267595,
+            "score_before": -1.5121051446267595,
+            "site": "A:162",
+            "steric_score_after": 1,
+            "steric_score_before": 1
+          }
+        ],
+        "termination_reason": "stagnation",
+        "valid_candidates": 3010
+      },
+      "molecularScoringModelVersion": "amber-glycam-v2",
+      "outputFormat": "PDB",
+      "priorModel": "conformer_population_x_attachment_vmm_v1",
+      "scanRotamers": false,
+      "scoringMode": "steric_prior",
+      "searchBudget": {
+        "autoCapGenerations": 500,
+        "autoCapPopulation": 256,
+        "capped": false,
+        "componentSizes": [
+          1
+        ],
+        "conformerCounts": [
+          5
+        ],
+        "generations": 100,
+        "graphEdges": 0,
+        "largestComponentSize": 1,
+        "maximumDegree": 0,
+        "populationSize": 128,
+        "requestedMode": "auto",
+        "requiredWork": 12928,
+        "rotamerCounts": [
+          1
+        ],
+        "siteCount": 1,
+        "sitePoseNeeds": [
+          20
+        ],
+        "terminationReason": null,
+        "totalBudget": 12928,
+        "version": "search_space_v1",
+        "vmmBasinCounts": [
+          16
+        ]
+      },
+      "searchBudgetMode": "auto",
+      "seed": 26000008,
+      "selectionPolicy": "joint_prior_v1"
+    },
+    "minimization_radius_angstrom": 5,
+    "minimized_coordinates": [],
+    "scoring_mode": "steric_prior",
+    "searchBudget": {
+      "autoCapGenerations": 500,
+      "autoCapPopulation": 256,
+      "capped": false,
+      "componentSizes": [
+        1
+      ],
+      "conformerCounts": [
+        5
+      ],
+      "generations": 100,
+      "graphEdges": 0,
+      "largestComponentSize": 1,
+      "maximumDegree": 0,
+      "populationSize": 128,
+      "requestedMode": "auto",
+      "requiredWork": 12928,
+      "rotamerCounts": [
+        1
+      ],
+      "siteCount": 1,
+      "sitePoseNeeds": [
+        20
+      ],
+      "terminationReason": null,
+      "totalBudget": 12928,
+      "version": "search_space_v1",
+      "vmmBasinCounts": [
+        16
+      ]
+    },
+    "searchDiagnostics": {
+      "clashStatus": "clash_free",
+      "compatibility": {
+        "algorithm": "arc_consistency_backtracking_v1",
+        "attemptsPerSite": [
+          0
+        ],
+        "backtracks": 0,
+        "checks": 0,
+        "graphEdges": 0,
+        "poolExpansions": 0,
+        "poolSizes": [],
+        "poseAttempts": 0,
+        "proposalBudget": 6464,
+        "seededStates": 0
+      },
+      "completeOutput": true,
+      "description": "best found within the configured search budget",
+      "evaluations": 3183,
+      "finalPriorScore": 0.5451835924119433,
+      "firstFeasibleScore": 0.6723981007352813,
+      "firstFeasibleVsFinal": {
+        "final": 0.5451835924119433,
+        "first": 0.6723981007352813
+      },
+      "generationLimit": 100,
+      "geometryCpuEvaluations": 1,
+      "geometryCpuSeconds": 0.00004,
+      "geometryGpuEvaluations": 3183,
+      "geometryGpuSeconds": 0.33386,
+      "geometryTransformSeconds": 0.000715,
+      "populationSize": 128,
+      "populationSources": [
+        "asset_metadata"
+      ],
+      "priorModel": "conformer_population_x_attachment_vmm_v1",
+      "searchBudget": 12928,
+      "selectionPolicy": "joint_prior_v1",
+      "sites": [
+        {
+          "attachmentLogDensity": 1.5121051446267595,
+          "clashPartners": [],
+          "conformerId": "model-5",
+          "conformerProbability": 0.1278,
+          "jointPriorScore": 0.5451835924119433,
+          "phiDegrees": -83.87016733137347,
+          "phiWithinVmm95": true,
+          "populationSource": "asset_metadata",
+          "psiDegrees": 179.32351162897345,
+          "psiWithinVmm95": true,
+          "site": {
+            "residue": {
+              "chain": "A",
+              "insertion_code": null,
+              "number": 162
+            }
+          },
+          "status": "clear",
+          "stericScore": 1
+        }
+      ],
+      "stoppingRule": "10 completed generations without >1e-4 joint-score improvement or configured budget",
+      "terminationReason": "stagnation",
+      "timings": {
+        "gaSeconds": 0.35917,
+        "materializationSeconds": 0.00294,
+        "preparationSeconds": 0.002665,
+        "proposalSeconds": 0.025270000000000015,
+        "scoringSeconds": 0.3339,
+        "statesPerSecond": 8862.098727622018
+      },
+      "validCandidates": 3010,
+      "vmmGateSatisfied": true
+    },
+    "seed": 26000008,
+    "selected_energy_kcal_per_mol": null,
+    "sites": [
+      {
+        "attachment_log_density": 1.5121051446267595,
+        "cluster_index": 4,
+        "cluster_weight": 12.78,
+        "conformer_id": "model-5",
+        "conformer_index": 4,
+        "conformer_probability": 0.1278,
+        "coordinates": [
+          {
+            "x": 16.61849967826942,
+            "y": -28.043334119784898,
+            "z": 2.761246175118887
+          },
+          {
+            "x": 15.688910010847014,
+            "y": -27.644484222561065,
+            "z": 3.165828440802944
+          },
+          {
+            "x": 17.75918064847911,
+            "y": -27.774186529585076,
+            "z": 3.628683492099834
+          },
+          {
+            "x": 17.728036274389666,
+            "y": -28.19268353820692,
+            "z": 5.035794106705929
+          },
+          {
+            "x": 16.8890077880172,
+            "y": -27.605696197457554,
+            "z": 5.394344048632458
+          },
+          {
+            "x": 19.123208331471087,
+            "y": -27.88559097712198,
+            "z": 5.621731040228211
+          },
+          {
+            "x": 19.194846988447857,
+            "y": -28.10796094569081,
+            "z": 6.68462684881213
+          },
+          {
+            "x": 19.337955405938903,
+            "y": -26.809283504487844,
+            "z": 5.549509725095934
+          },
+          {
+            "x": 20.224587822671875,
+            "y": -28.549462216562393,
+            "z": 4.920988438550436
+          },
+          {
+            "x": 20.224960408607505,
+            "y": -28.416597681741948,
+            "z": 3.977445712137547
+          },
+          {
+            "x": 17.37233614550087,
+            "y": -29.66799771294867,
+            "z": 5.2026668250111126
+          },
+          {
+            "x": 18.19314382288724,
+            "y": -30.323386639869938,
+            "z": 4.914871565820503
+          },
+          {
+            "x": 16.1704557577793,
+            "y": -30.029513982035155,
+            "z": 4.311891589165376
+          },
+          {
+            "x": 15.372815620123802,
+            "y": -29.440514724904162,
+            "z": 4.766389208411137
+          },
+          {
+            "x": 15.84539033162096,
+            "y": -31.430442847741336,
+            "z": 4.465751206829308
+          },
+          {
+            "x": 16.09658529843353,
+            "y": -31.548567426923174,
+            "z": 5.387556865545471
+          },
+          {
+            "x": 16.39787627663923,
+            "y": -29.624751300882913,
+            "z": 2.7994432166422234
+          },
+          {
+            "x": 17.316477492976567,
+            "y": -30.096730149307422,
+            "z": 2.4633037039641703
+          },
+          {
+            "x": 15.227845609915946,
+            "y": -29.98514099681827,
+            "z": 1.9385230658787012
+          },
+          {
+            "x": 14.276436839288952,
+            "y": -30.00100244411351,
+            "z": 2.2871729843696382
+          },
+          {
+            "x": 15.305723884118617,
+            "y": -30.371250715436105,
+            "z": 0.6947677605247624
+          },
+          {
+            "x": 16.32599555767227,
+            "y": -30.76658650316085,
+            "z": 0.14105996115032515
+          },
+          {
+            "x": 13.912545542926942,
+            "y": -30.32429735029499,
+            "z": -0.08290729445407541
+          },
+          {
+            "x": 13.738639559187378,
+            "y": -31.223269894709574,
+            "z": -0.6746116743671782
+          },
+          {
+            "x": 13.126294288195513,
+            "y": -30.11063029146357,
+            "z": 0.6366073700271883
+          },
+          {
+            "x": 13.848604532086684,
+            "y": -29.498725826214006,
+            "z": -0.7945302323638295
+          },
+          {
+            "x": 16.997429660828672,
+            "y": -29.937748538718104,
+            "z": 6.6437801514873644
+          },
+          {
+            "x": 17.757459512139967,
+            "y": -31.09833077616763,
+            "z": 7.224811557895297
+          },
+          {
+            "x": 18.777072393308107,
+            "y": -31.00708949589554,
+            "z": 6.857531553906087
+          },
+          {
+            "x": 17.21757899811639,
+            "y": -32.29980416262387,
+            "z": 6.63447967478632
+          },
+          {
+            "x": 17.690217461278312,
+            "y": -33.627608478528515,
+            "z": 7.212051819028883
+          },
+          {
+            "x": 18.738217092548634,
+            "y": -33.70751729190192,
+            "z": 6.9167429055119936
+          },
+          {
+            "x": 16.869724240438593,
+            "y": -34.76625798889939,
+            "z": 6.522027060713471
+          },
+          {
+            "x": 17.330779037366604,
+            "y": -35.750933696582685,
+            "z": 6.616076116679299
+          },
+          {
+            "x": 16.69779240051594,
+            "y": -34.54003184926218,
+            "z": 5.46623106897754
+          },
+          {
+            "x": 15.530894266072673,
+            "y": -34.88971879207767,
+            "z": 7.048317598171559
+          },
+          {
+            "x": 15.263192115370359,
+            "y": -35.78279638551324,
+            "z": 6.82763010280153
+          },
+          {
+            "x": 17.734928415309227,
+            "y": -33.70478147311796,
+            "z": 8.694878261838609
+          },
+          {
+            "x": 16.692837697600506,
+            "y": -33.78769493535897,
+            "z": 9.033638197256792
+          },
+          {
+            "x": 18.40119606216149,
+            "y": -32.45320246497977,
+            "z": 9.303034828148453
+          },
+          {
+            "x": 19.44949430405706,
+            "y": -32.46410630421357,
+            "z": 8.99559230940941
+          },
+          {
+            "x": 18.506114358222938,
+            "y": -32.612206585576025,
+            "z": 10.731485331590898
+          },
+          {
+            "x": 19.01395283477617,
+            "y": -33.413587255135454,
+            "z": 10.823740977426624
+          },
+          {
+            "x": 17.746133747238325,
+            "y": -31.199425605877455,
+            "z": 8.821745984368512
+          },
+          {
+            "x": 16.71980814069948,
+            "y": -31.174480064993617,
+            "z": 9.202085923571182
+          },
+          {
+            "x": 18.42739429838358,
+            "y": -29.9714735496998,
+            "z": 9.322687906333869
+          },
+          {
+            "x": 19.29357430815336,
+            "y": -29.72485242203116,
+            "z": 8.877456269921236
+          },
+          {
+            "x": 17.97419366077605,
+            "y": -29.241304803527008,
+            "z": 10.38263214268999
+          },
+          {
+            "x": 16.93529005448963,
+            "y": -29.441437354603394,
+            "z": 10.965857878443078
+          },
+          {
+            "x": 18.80495925446867,
+            "y": -28.044652365657615,
+            "z": 10.806252811777084
+          },
+          {
+            "x": 18.852523330823498,
+            "y": -27.236063513840378,
+            "z": 10.073317802818307
+          },
+          {
+            "x": 18.479987940964662,
+            "y": -27.543773567366337,
+            "z": 11.711926635414356
+          },
+          {
+            "x": 19.837208934123208,
+            "y": -28.328053119393143,
+            "z": 11.0161804460591
+          },
+          {
+            "x": 18.557186923764085,
+            "y": -34.875469826916884,
+            "z": 9.133100492622416
+          },
+          {
+            "x": 17.87235002911412,
+            "y": -35.83865271288171,
+            "z": 10.039845857049867
+          },
+          {
+            "x": 16.90933435177165,
+            "y": -36.131642681442386,
+            "z": 9.63334409381207
+          },
+          {
+            "x": 17.572405243570614,
+            "y": -35.130947118166446,
+            "z": 11.327562020198396
+          },
+          {
+            "x": 17.065130428502854,
+            "y": -35.925056755374044,
+            "z": 12.463086632917996
+          },
+          {
+            "x": 16.0718375522305,
+            "y": -36.36679995816639,
+            "z": 12.302368853150595
+          },
+          {
+            "x": 16.975455459210945,
+            "y": -34.9798454582796,
+            "z": 13.621893348348799
+          },
+          {
+            "x": 16.605038218416627,
+            "y": -34.00616528471599,
+            "z": 13.297518584639489
+          },
+          {
+            "x": 17.926784565421578,
+            "y": -34.900071843563694,
+            "z": 14.149259541872462
+          },
+          {
+            "x": 16.056388240898734,
+            "y": -35.511263637293965,
+            "z": 14.655309124905806
+          },
+          {
+            "x": 18.126149591731362,
+            "y": -37.05784233156835,
+            "z": 12.712558422160832
+          },
+          {
+            "x": 19.10523160056288,
+            "y": -36.61783129340235,
+            "z": 12.91714020598949
+          },
+          {
+            "x": 17.690793414307144,
+            "y": -37.81055336173618,
+            "z": 13.872493378889981
+          },
+          {
+            "x": 17.754046869692996,
+            "y": -37.28577527160385,
+            "z": 14.679029153979236
+          },
+          {
+            "x": 18.332353318201555,
+            "y": -37.96569922068512,
+            "z": 11.568540112834873
+          },
+          {
+            "x": 17.318359780072893,
+            "y": -38.24873478896305,
+            "z": 11.321321643211547
+          },
+          {
+            "x": 18.743465012362492,
+            "y": -37.15680874831272,
+            "z": 10.338998580950209
+          },
+          {
+            "x": 18.55138590253249,
+            "y": -37.81479273453738,
+            "z": 9.491803981440263
+          },
+          {
+            "x": 20.135896910281854,
+            "y": -36.96631513293295,
+            "z": 10.307004954143737
+          },
+          {
+            "x": 20.331270278381567,
+            "y": -36.4087261803798,
+            "z": 9.54620484437242
+          },
+          {
+            "x": 19.267947671808606,
+            "y": -39.21092162758247,
+            "z": 11.89777766060148
+          },
+          {
+            "x": 15.687644212334847,
+            "y": -34.62680155804847,
+            "z": 15.771232362308446
+          },
+          {
+            "x": 16.61883966379245,
+            "y": -34.13039010645481,
+            "z": 16.065367878544333
+          },
+          {
+            "x": 15.18818895621969,
+            "y": -35.420778749352365,
+            "z": 16.943058999157138
+          },
+          {
+            "x": 15.957650506188372,
+            "y": -36.1292841276576,
+            "z": 17.22783619633479
+          },
+          {
+            "x": 14.977322760953104,
+            "y": -34.607075847857004,
+            "z": 18.143904133132292
+          },
+          {
+            "x": 15.862574502393484,
+            "y": -34.55915478945569,
+            "z": 18.498550332094684
+          },
+          {
+            "x": 13.82466521880885,
+            "y": -36.02269762071887,
+            "z": 16.5831858412111
+          },
+          {
+            "x": 13.950623444239028,
+            "y": -36.661432874136096,
+            "z": 15.70708207938348
+          },
+          {
+            "x": 12.693571582541345,
+            "y": -35.08020206043358,
+            "z": 16.06241112519884
+          },
+          {
+            "x": 12.199143645141795,
+            "y": -34.42508612063621,
+            "z": 16.7852479810261
+          },
+          {
+            "x": 13.319369651375483,
+            "y": -34.186576519665365,
+            "z": 14.92115735415131
+          },
+          {
+            "x": 13.438789365579234,
+            "y": -34.81159781831194,
+            "z": 14.043271650829032
+          },
+          {
+            "x": 12.46814448421532,
+            "y": -33.04236872831146,
+            "z": 14.555465892672983
+          },
+          {
+            "x": 13.032126136279917,
+            "y": -32.421195561528506,
+            "z": 13.854062589998032
+          },
+          {
+            "x": 11.502613138691519,
+            "y": -33.31527486682873,
+            "z": 14.122519636919922
+          },
+          {
+            "x": 12.206247158484906,
+            "y": -32.138456962003374,
+            "z": 15.723643237730256
+          },
+          {
+            "x": 14.695708838777719,
+            "y": -33.636214975374116,
+            "z": 15.298512110032707
+          },
+          {
+            "x": 11.651078140923591,
+            "y": -35.87540477333866,
+            "z": 15.506826685556799
+          },
+          {
+            "x": 11.04782920598072,
+            "y": -36.23228445451677,
+            "z": 16.15225647697683
+          },
+          {
+            "x": 13.370606080186308,
+            "y": -36.78065953997425,
+            "z": 17.76628601769325
+          },
+          {
+            "x": 11.101966179702604,
+            "y": -31.16006265647203,
+            "z": 15.678753341278707
+          },
+          {
+            "x": 11.191462501283976,
+            "y": -30.64773644399545,
+            "z": 14.7173557854087
+          },
+          {
+            "x": 11.136211145210837,
+            "y": -30.12827158178266,
+            "z": 16.835371022506475
+          },
+          {
+            "x": 12.193117383121006,
+            "y": -29.939328083170317,
+            "z": 16.992261298172938
+          },
+          {
+            "x": 10.598407575006908,
+            "y": -30.864876560488213,
+            "z": 18.13152318379854
+          },
+          {
+            "x": 11.275736768039012,
+            "y": -31.710874796025443,
+            "z": 18.251781862214646
+          },
+          {
+            "x": 9.141710746045526,
+            "y": -31.312553184747003,
+            "z": 17.89145446741489
+          },
+          {
+            "x": 8.631110343218348,
+            "y": -30.41140067672268,
+            "z": 17.550214982720902
+          },
+          {
+            "x": 9.033378432161381,
+            "y": -32.34543149567379,
+            "z": 16.745785883318458
+          },
+          {
+            "x": 9.505295953244286,
+            "y": -33.23758300852069,
+            "z": 17.151768064479107
+          },
+          {
+            "x": 7.598221061644896,
+            "y": -32.73056587709032,
+            "z": 16.376007801081126
+          },
+          {
+            "x": 7.571631912472061,
+            "y": -33.301860508315436,
+            "z": 15.455744544463961
+          },
+          {
+            "x": 7.1328556763302196,
+            "y": -33.246313335785864,
+            "z": 17.22051334694806
+          },
+          {
+            "x": 6.823829449327112,
+            "y": -31.59206853643907,
+            "z": 16.05819113049587
+          },
+          {
+            "x": 5.977225413299111,
+            "y": -31.92024126394224,
+            "z": 15.73830635889173
+          },
+          {
+            "x": 9.752219325909227,
+            "y": -31.844743126232967,
+            "z": 15.564079521237549
+          },
+          {
+            "x": 8.548451384981172,
+            "y": -31.84252390878321,
+            "z": 19.12103381100116
+          },
+          {
+            "x": 7.599413808876539,
+            "y": -31.730593488116483,
+            "z": 19.079114125043247
+          },
+          {
+            "x": 10.692710836365642,
+            "y": -29.96605472760545,
+            "z": 19.320562799467577
+          },
+          {
+            "x": 11.545641955534641,
+            "y": -30.079583587803253,
+            "z": 19.739864246943373
+          },
+          {
+            "x": 10.416511985061199,
+            "y": -28.905004202654304,
+            "z": 16.492820240810758
+          },
+          {
+            "x": 10.654425216362409,
+            "y": -28.124630499109514,
+            "z": 16.987455639046278
+          },
+          {
+            "x": 13.40869591314187,
+            "y": -38.21748091142618,
+            "z": 17.444415684850377
+          },
+          {
+            "x": 12.800695095064167,
+            "y": -38.332159496671665,
+            "z": 16.550291628970584
+          },
+          {
+            "x": 12.65338791334608,
+            "y": -39.055409051445885,
+            "z": 18.452462934540392
+          },
+          {
+            "x": 11.744465294066707,
+            "y": -38.46862559357281,
+            "z": 18.59451167874052
+          },
+          {
+            "x": 13.33404013279892,
+            "y": -39.171312778751016,
+            "z": 19.829079032859266
+          },
+          {
+            "x": 13.541845045749493,
+            "y": -38.123300436279976,
+            "z": 20.0629021458784
+          },
+          {
+            "x": 14.739980638614245,
+            "y": -39.76629971686823,
+            "z": 19.680711793963162
+          },
+          {
+            "x": 14.705618139994241,
+            "y": -40.81146514848734,
+            "z": 19.369437896507822
+          },
+          {
+            "x": 15.539594523821835,
+            "y": -38.9383023152445,
+            "z": 18.62222280607166
+          },
+          {
+            "x": 15.640721265535985,
+            "y": -37.885556185968916,
+            "z": 18.895012045972262
+          },
+          {
+            "x": 16.94293135365688,
+            "y": -39.47722986318601,
+            "z": 18.28014556318889
+          },
+          {
+            "x": 17.240883894087236,
+            "y": -40.22781554179484,
+            "z": 19.008191868528318
+          },
+          {
+            "x": 16.887457089045846,
+            "y": -39.98192058915746,
+            "z": 17.320188857350406
+          },
+          {
+            "x": 17.937591462953197,
+            "y": -38.40859274337496,
+            "z": 18.20138025904677
+          },
+          {
+            "x": 18.386214686032325,
+            "y": -38.47333355667507,
+            "z": 19.052036376880135
+          },
+          {
+            "x": 14.760746500639709,
+            "y": -38.72215186699898,
+            "z": 17.326885112453297
+          },
+          {
+            "x": 15.407533983217709,
+            "y": -39.570405293618904,
+            "z": 20.935905765845014
+          },
+          {
+            "x": 15.386041879733808,
+            "y": -40.39531061398742,
+            "z": 21.42908251095323
+          },
+          {
+            "x": 12.510990236557879,
+            "y": -39.669359141677866,
+            "z": 20.869705617505723
+          },
+          {
+            "x": 12.950245981139261,
+            "y": -40.41795877889953,
+            "z": 21.283108537190444
+          },
+          {
+            "x": 12.330366001064434,
+            "y": -40.37289653428883,
+            "z": 17.912668921292674
+          },
+          {
+            "x": 11.976483921429125,
+            "y": -40.976505848444376,
+            "z": 18.567567592521787
+          },
+          {
+            "x": 18.531820533076786,
+            "y": -40.48805492484597,
+            "z": 11.761761570952585
+          },
+          {
+            "x": 17.48938451109483,
+            "y": -40.331899646514586,
+            "z": 12.024108038669775
+          },
+          {
+            "x": 19.156957583149975,
+            "y": -41.674776283103384,
+            "z": 12.562512522548309
+          },
+          {
+            "x": 19.443066619359094,
+            "y": -41.33498907255846,
+            "z": 13.560356333447379
+          },
+          {
+            "x": 20.43305389605584,
+            "y": -42.1956394248392,
+            "z": 11.927326890020957
+          },
+          {
+            "x": 21.192108014748158,
+            "y": -41.420812820880556,
+            "z": 12.046215824300537
+          },
+          {
+            "x": 20.247867690333162,
+            "y": -42.548718788278144,
+            "z": 10.434981409804125
+          },
+          {
+            "x": 19.560138118607956,
+            "y": -43.38714911352349,
+            "z": 10.420127929281529
+          },
+          {
+            "x": 19.652171912070884,
+            "y": -41.33623223800252,
+            "z": 9.56118686578292
+          },
+          {
+            "x": 20.4206020560902,
+            "y": -40.581024586432406,
+            "z": 9.413872518985343
+          },
+          {
+            "x": 19.110344043755912,
+            "y": -41.86714163868716,
+            "z": 8.19743843979595
+          },
+          {
+            "x": 19.999954896375783,
+            "y": -42.24268899505928,
+            "z": 7.698000041169214
+          },
+          {
+            "x": 18.51950024591306,
+            "y": -42.76688826827767,
+            "z": 8.36363594005132
+          },
+          {
+            "x": 18.42402616283291,
+            "y": -40.86362306076981,
+            "z": 7.3947777206249405
+          },
+          {
+            "x": 18.15156960587276,
+            "y": -41.26317536439223,
+            "z": 6.567039005063421
+          },
+          {
+            "x": 18.463474853818187,
+            "y": -40.76309149470997,
+            "z": 10.33693359769963
+          },
+          {
+            "x": 21.446744535846232,
+            "y": -42.93629872683135,
+            "z": 9.782253211758634
+          },
+          {
+            "x": 21.775480376473993,
+            "y": -43.68998018936159,
+            "z": 10.287658989451211
+          },
+          {
+            "x": 20.87312868288121,
+            "y": -43.348485969049094,
+            "z": 12.780598844033229
+          },
+          {
+            "x": 21.63710481580957,
+            "y": -43.77861774821076,
+            "z": 12.402879211407326
+          },
+          {
+            "x": 18.113334031996853,
+            "y": -42.76076112251917,
+            "z": 12.668911827234146
+          },
+          {
+            "x": 17.40570924760461,
+            "y": -42.69210397097193,
+            "z": 13.96377682407947
+          },
+          {
+            "x": 17.22421346104313,
+            "y": -41.644160326379314,
+            "z": 14.196199708534438
+          },
+          {
+            "x": 18.356348313474037,
+            "y": -43.238188422550365,
+            "z": 15.059356185963926
+          },
+          {
+            "x": 17.748212699449915,
+            "y": -42.92882584372171,
+            "z": 16.360120526563712
+          },
+          {
+            "x": 17.597321848898485,
+            "y": -41.847438170317176,
+            "z": 16.36556580236829
+          },
+          {
+            "x": 18.69463120517275,
+            "y": -43.25761155943399,
+            "z": 17.517217741653663
+          },
+          {
+            "x": 18.247201550768004,
+            "y": -43.221173188752495,
+            "z": 18.505038043885463
+          },
+          {
+            "x": 19.559379589818462,
+            "y": -42.59390481127059,
+            "z": 17.463836249589612
+          },
+          {
+            "x": 19.20645274706799,
+            "y": -44.61454707512563,
+            "z": 17.41704431450535
+          },
+          {
+            "x": 19.65597455345646,
+            "y": -44.78327443583233,
+            "z": 16.590348951430048
+          },
+          {
+            "x": 16.423186101884834,
+            "y": -43.67177588178371,
+            "z": 16.569957979581005
+          },
+          {
+            "x": 16.627319196804493,
+            "y": -44.74055066874113,
+            "z": 16.64299313770811
+          },
+          {
+            "x": 15.423885849721795,
+            "y": -43.45990034131394,
+            "z": 15.367105635617898
+          },
+          {
+            "x": 15.029382072865188,
+            "y": -42.444429001816964,
+            "z": 15.447689310801334
+          },
+          {
+            "x": 14.297971651459385,
+            "y": -44.38686604451225,
+            "z": 15.53626769769203
+          },
+          {
+            "x": 13.731036164468208,
+            "y": -44.1671258565645,
+            "z": 16.28063615711973
+          },
+          {
+            "x": 16.098469270532302,
+            "y": -43.54555166121084,
+            "z": 14.00881772071638
+          },
+          {
+            "x": 16.32487941075147,
+            "y": -44.591652965531665,
+            "z": 13.807592698653492
+          },
+          {
+            "x": 15.150859312449677,
+            "y": -42.942638331678104,
+            "z": 12.967416796761349
+          },
+          {
+            "x": 15.119079680353241,
+            "y": -41.94929142580449,
+            "z": 12.817864198739434
+          },
+          {
+            "x": 14.230403890431159,
+            "y": -43.70673219336281,
+            "z": 12.307832543907725
+          },
+          {
+            "x": 14.260544604957357,
+            "y": -44.93229802538635,
+            "z": 12.428807453307577
+          },
+          {
+            "x": 13.108310273026351,
+            "y": -42.97613375872416,
+            "z": 11.539129193399248
+          },
+          {
+            "x": 12.265412677815863,
+            "y": -42.79790224586033,
+            "z": 12.197149840347834
+          },
+          {
+            "x": 13.485217476019173,
+            "y": -42.03517475450971,
+            "z": 11.13499541267822
+          },
+          {
+            "x": 12.823502733037381,
+            "y": -43.61928378736695,
+            "z": 10.698521849972947
+          },
+          {
+            "x": 15.710522117925589,
+            "y": -43.274486449934116,
+            "z": 17.78782667254752
+          },
+          {
+            "x": 15.592136038875337,
+            "y": -44.24017180580271,
+            "z": 18.871309727213358
+          },
+          {
+            "x": 16.61117075911696,
+            "y": -44.54309766096748,
+            "z": 19.10404383561773
+          },
+          {
+            "x": 14.778996517954385,
+            "y": -45.40808431469604,
+            "z": 18.326411120969098
+          },
+          {
+            "x": 14.607037018558952,
+            "y": -46.4670003696704,
+            "z": 19.42601637699748
+          },
+          {
+            "x": 15.59129419980406,
+            "y": -46.82700606536499,
+            "z": 19.739338416175848
+          },
+          {
+            "x": 13.857033879190706,
+            "y": -47.62958161323638,
+            "z": 18.937962954669196
+          },
+          {
+            "x": 12.847448058756047,
+            "y": -47.29107888475161,
+            "z": 18.705295006757037
+          },
+          {
+            "x": 13.760107420984724,
+            "y": -48.42893543022764,
+            "z": 19.668880690779854
+          },
+          {
+            "x": 14.498182896802291,
+            "y": -48.22296568873204,
+            "z": 17.783153759969107
+          },
+          {
+            "x": 14.791919898255856,
+            "y": -47.516439621603034,
+            "z": 17.186424767507475
+          },
+          {
+            "x": 13.84063196958113,
+            "y": -45.83153413251014,
+            "z": 20.61679803722353
+          },
+          {
+            "x": 13.629339973934416,
+            "y": -46.485261137002766,
+            "z": 21.46382501210258
+          },
+          {
+            "x": 12.532334400454971,
+            "y": -45.293942202380606,
+            "z": 20.104901185037278
+          },
+          {
+            "x": 12.213650101020633,
+            "y": -44.66405737157295,
+            "z": 20.76818499850814
+          },
+          {
+            "x": 14.688063568277443,
+            "y": -44.67526573267985,
+            "z": 21.2408766164785
+          },
+          {
+            "x": 15.64088274274562,
+            "y": -45.091210888558436,
+            "z": 21.58753674984679
+          },
+          {
+            "x": 14.031755984245425,
+            "y": -43.984176343947595,
+            "z": 22.36821055632229
+          },
+          {
+            "x": 13.663233761027353,
+            "y": -44.701541531457615,
+            "z": 22.893296795661236
+          },
+          {
+            "x": 15.029536132479603,
+            "y": -43.58854466262365,
+            "z": 20.1423677162901
+          },
+          {
+            "x": 14.172341151194573,
+            "y": -42.98188994708538,
+            "z": 19.850222512367584
+          },
+          {
+            "x": 15.99025581732161,
+            "y": -42.653194606187796,
+            "z": 20.783618805242394
+          },
+          {
+            "x": 16.78142331312176,
+            "y": -43.05022900426843,
+            "z": 21.1551409180837
+          }
+        ],
+        "joint_prior_score": 0.5451835924119433,
+        "main_cluster": 4,
+        "phi_component": 0,
+        "phi_degrees": -83.87016733137347,
+        "phi_within_vmm95": true,
+        "prior_score": 0.5451835924119433,
+        "psi_component": 3,
+        "psi_degrees": 179.32351162897345,
+        "psi_within_vmm95": true,
+        "rotamer_index": null,
+        "site": {
+          "residue": {
+            "chain": "A",
+            "insertion_code": null,
+            "number": 162
+          }
+        },
+        "steric_score": 1
+      }
+    ],
+    "termination_reason": "stagnation",
+    "timings": {
+      "ga_seconds": 0.35917,
+      "loading_seconds": 0,
+      "materialization_seconds": 0.00294,
+      "mh_seconds": 0,
+      "output_seconds": 0,
+      "parameterization_seconds": 0,
+      "preparation_seconds": 0.002665,
+      "proposal_seconds": 0.025270000000000015,
+      "scoring_seconds": 0.3339,
+      "solvation_seconds": 0,
+      "states_per_second": 8862.098727622018
+    },
+    "torsionObservations": [
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "NAG",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:2:C1",
+          "B:1:O4"
+        ],
+        "linkage": "NAG1-NAG4",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": -72.81258507762877,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 12.18878112188781,
+        "psiDegrees": 111.16426149175197,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "BMA",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:3:C1",
+          "B:2:O4"
+        ],
+        "linkage": "BMA1-NAG4",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": -65.10127411908569,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 24.47755224477552,
+        "psiDegrees": 114.70124041021347,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "MAN",
+          "1",
+          "BMA",
+          "6"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:4:C1",
+          "B:3:O6"
+        ],
+        "linkage": "MAN1-BMA6",
+        "nearestPopulation": 0,
+        "omegaDegrees": 160.0534654563624,
+        "origin": "accepted",
+        "phiDegrees": 76.08296583435435,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 8.82911708829117,
+        "psiDegrees": -170.99099059773135,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "MAN",
+          "1",
+          "BMA",
+          "3"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:7:C1",
+          "B:3:O3"
+        ],
+        "linkage": "MAN1-BMA3",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": 78.18774441144643,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 46.31536846315368,
+        "psiDegrees": -115.45555280959907,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "MAN",
+          "1",
+          "MAN",
+          "6"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:5:C1",
+          "B:4:O6"
+        ],
+        "linkage": "MAN1-MAN6",
+        "nearestPopulation": 0,
+        "omegaDegrees": -65.58126372493035,
+        "origin": "accepted",
+        "phiDegrees": 63.155121418596906,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 30.864413558644138,
+        "psiDegrees": -163.1632785239319,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "MAN",
+          "1",
+          "MAN",
+          "3"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:6:C1",
+          "B:4:O3"
+        ],
+        "linkage": "MAN1-MAN3",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": 70.3907940903893,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 15.295970402959705,
+        "psiDegrees": -110.65329749032253,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "allowed",
+        "branchPath": [
+          "NAG",
+          "1",
+          "MAN",
+          "2"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:8:C1",
+          "B:7:O2"
+        ],
+        "linkage": "NAG1-MAN2",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": -74.84421492146598,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 58.52914708529147,
+        "psiDegrees": -97.29130379879103,
+        "site": "A:162",
+        "stage": "Build"
+      },
+      {
+        "angleConvention": "glycoshape-v2",
+        "assessment": "core",
+        "branchPath": [
+          "GAL",
+          "1",
+          "NAG",
+          "4"
+        ],
+        "conventionsVersion": 2,
+        "domain": "internal_glycosidic",
+        "frame": null,
+        "glycanIndex": 1,
+        "involvedAtoms": [
+          "B:9:C1",
+          "B:8:O4"
+        ],
+        "linkage": "GAL1-NAG4",
+        "nearestPopulation": 0,
+        "omegaDegrees": null,
+        "origin": "accepted",
+        "phiDegrees": -62.958044873657016,
+        "policyVersion": "glycoshape-torsion-v1",
+        "populationPercentile": 31.28937106289371,
+        "psiDegrees": 123.6630966994743,
+        "site": "A:162",
+        "stage": "Build"
+      }
+    ],
+    "total_score": 0.5451835924119433,
+    "vmm_gate_satisfied": true,
+    "vmm_polish": {
+      "accepted_moves": 0,
+      "applied": true,
+      "compatibility_algorithm": "arc_consistency_backtracking_v1",
+      "compatibility_attempts_per_site": [
+        0
+      ],
+      "compatibility_backtracks": 0,
+      "compatibility_checks": 0,
+      "compatibility_graph_edges": 0,
+      "compatibility_pool_expansions": 0,
+      "compatibility_pool_sizes": [],
+      "compatibility_pose_attempts": 0,
+      "compatibility_proposal_budget": 6464,
+      "compatibility_seeded_states": 0,
+      "evaluations": 3183,
+      "final_prior_score": 0.5451835924119433,
+      "first_feasible_score": 0.6723981007352813,
+      "geometry_cpu_evaluations": 1,
+      "geometry_cpu_seconds": 0.00004,
+      "geometry_gpu_evaluations": 3183,
+      "geometry_gpu_seconds": 0.33386,
+      "geometry_transform_seconds": 0.000715,
+      "prior_model": "conformer_population_x_attachment_vmm_v1",
+      "proposals": 180,
+      "score_after": 0.5451835924119433,
+      "score_before": 0.5451835924119433,
+      "search_budget": 12928,
+      "selection_policy": "joint_prior_v1",
+      "sites": [
+        {
+          "component_switched": false,
+          "final_phi_component": 0,
+          "final_psi_component": 3,
+          "original_phi_component": 0,
+          "original_psi_component": 3,
+          "proposals": 180,
+          "score_after": -1.5121051446267595,
+          "score_before": -1.5121051446267595,
+          "site": "A:162",
+          "steric_score_after": 1,
+          "steric_score_before": 1
+        }
+      ],
+      "termination_reason": "stagnation",
+      "valid_candidates": 3010
+    },
+    "warnings": []
+  },
+  "provenance": {
+    "engineVersion": "0.2.4",
+    "method": {
+      "attachmentVmmPolish": {
+        "accepted_moves": 0,
+        "applied": true,
+        "compatibility_algorithm": "arc_consistency_backtracking_v1",
+        "compatibility_attempts_per_site": [
+          0
+        ],
+        "compatibility_backtracks": 0,
+        "compatibility_checks": 0,
+        "compatibility_graph_edges": 0,
+        "compatibility_pool_expansions": 0,
+        "compatibility_pool_sizes": [],
+        "compatibility_pose_attempts": 0,
+        "compatibility_proposal_budget": 6464,
+        "compatibility_seeded_states": 0,
+        "evaluations": 3183,
+        "final_prior_score": 0.5451835924119433,
+        "first_feasible_score": 0.6723981007352813,
+        "geometry_cpu_evaluations": 1,
+        "geometry_cpu_seconds": 0.00004,
+        "geometry_gpu_evaluations": 3183,
+        "geometry_gpu_seconds": 0.33386,
+        "geometry_transform_seconds": 0.000715,
+        "prior_model": "conformer_population_x_attachment_vmm_v1",
+        "proposals": 180,
+        "score_after": 0.5451835924119433,
+        "score_before": 0.5451835924119433,
+        "search_budget": 12928,
+        "selection_policy": "joint_prior_v1",
+        "sites": [
+          {
+            "component_switched": false,
+            "final_phi_component": 0,
+            "final_psi_component": 3,
+            "original_phi_component": 0,
+            "original_psi_component": 3,
+            "proposals": 180,
+            "score_after": -1.5121051446267595,
+            "score_before": -1.5121051446267595,
+            "site": "A:162",
+            "steric_score_after": 1,
+            "steric_score_before": 1
+          }
+        ],
+        "termination_reason": "stagnation",
+        "valid_candidates": 3010
+      },
+      "molecularScoringModelVersion": "amber-glycam-v2",
+      "outputFormat": "PDB",
+      "priorModel": "conformer_population_x_attachment_vmm_v1",
+      "scanRotamers": false,
+      "scoringMode": "steric_prior",
+      "searchBudget": {
+        "autoCapGenerations": 500,
+        "autoCapPopulation": 256,
+        "capped": false,
+        "componentSizes": [
+          1
+        ],
+        "conformerCounts": [
+          5
+        ],
+        "generations": 100,
+        "graphEdges": 0,
+        "largestComponentSize": 1,
+        "maximumDegree": 0,
+        "populationSize": 128,
+        "requestedMode": "auto",
+        "requiredWork": 12928,
+        "rotamerCounts": [
+          1
+        ],
+        "siteCount": 1,
+        "sitePoseNeeds": [
+          20
+        ],
+        "totalBudget": 12928,
+        "version": "search_space_v1",
+        "vmmBasinCounts": [
+          16
+        ]
+      },
+      "searchBudgetMode": "auto",
+      "seed": 26000008,
+      "selectionPolicy": "joint_prior_v1"
+    },
+    "prolineConversions": [],
+    "replacements": [],
+    "request": {
+      "assignments": [
+        {
+          "anomer": "beta",
+          "evidence": "ECO:0000255",
+          "excluded": false,
+          "existingGlycanResidues": [],
+          "glycanAsset": "glycans/GS00094-PDB-beta-L1.pdb",
+          "glycanId": "GS00094",
+          "id": "uniprot-0-162",
+          "level": 1,
+          "provenance": "uniprot",
+          "replaceExisting": false,
+          "residueName": "ASN",
+          "site": {
+            "chain": "A",
+            "model": 1,
+            "residueNumber": 162
+          },
+          "sourceDescription": "N-linked (GlcNAc...) asparagine",
+          "unresolved": false
+        }
+      ],
+      "createdAt": "2026-10-29T14:45:45.355Z",
+      "input": {
+        "asset": "protein.pdb",
+        "kind": "uniprot",
+        "label": "Q9UGT4.pdb",
+        "sha256": "c7b35d96fa453a1ce138018cc7414d2f6029396190fa7c7a7820447eac23a88c",
+        "sourceId": "Q9UGT4",
+        "sourceUrl": "https://alphafold.ebi.ac.uk/files/AF-Q9UGT4-F1-model_v6.pdb"
+      },
+      "options": {
+        "calculateHotspots": true,
+        "calculateSasa": true,
+        "computeBackend": "auto",
+        "ensembleBurnInSteps": 250,
+        "ensembleBurnInSweeps": 250,
+        "ensembleFrames": 50,
+        "ensembleMhChains": 8,
+        "ensembleTemperatureK": 300,
+        "ensembleThinningAccepted": 50,
+        "ensembleThinningSteps": 50,
+        "generations": 100,
+        "localRadius": 5,
+        "outputFormat": "PDB",
+        "populationSize": 128,
+        "postRelax": false,
+        "preMinimization": false,
+        "saxsMode": "model",
+        "scanRotamers": false,
+        "scoringMode": "steric_prior",
+        "searchBudgetMode": "auto",
+        "seed": 26000008,
+        "useObc2": false
+      },
+      "profile": "public",
+      "schemaVersion": 1,
+      "workflow": "site_build"
+    },
+    "schemaVersion": 1,
+    "searchBudget": {
+      "autoCapGenerations": 500,
+      "autoCapPopulation": 256,
+      "capped": false,
+      "componentSizes": [
+        1
+      ],
+      "conformerCounts": [
+        5
+      ],
+      "generations": 100,
+      "graphEdges": 0,
+      "largestComponentSize": 1,
+      "maximumDegree": 0,
+      "populationSize": 128,
+      "requestedMode": "auto",
+      "requiredWork": 12928,
+      "rotamerCounts": [
+        1
+      ],
+      "siteCount": 1,
+      "sitePoseNeeds": [
+        20
+      ],
+      "totalBudget": 12928,
+      "version": "search_space_v1",
+      "vmmBasinCounts": [
+        16
+      ]
+    },
+    "glycoshapeDataset": {
+      "schemaVersion": 1,
+      "policyVersion": "glycoshape-ce-dataset-access-v1",
+      "sourceLevels": [
+        1
+      ],
+      "sources": [
+        {
+          "glycanId": "GS00094",
+          "level": 1,
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "licensingUrl": "https://glycoshape.org/licensing",
+      "researchOutputPermission": "glycoshape-research-output-v1",
+      "inputStructure": "user-provided; GlycoShape claims no ownership"
+    }
+  }
+}

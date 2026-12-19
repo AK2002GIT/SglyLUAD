@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "SglyLUAD: analysis code, supplementary tables and glycan models for 'Separating glycoform change from protein abundance in lung adenocarcinoma: a site-level glycoproteomic reanalysis of the CPTAC cohort'"
+type: software
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+authors:
+  - family-names: Balasundar
+    given-names: Anishkiran
+    affiliation: "Independent Researcher, Kanyakumari district, Tamil Nadu, India"
+    orcid: "https://orcid.org/0009-0007-7056-5356"
+keywords:
+  - N-glycosylation
+  - glycoproteomics
+  - intact glycopeptides
+  - lung adenocarcinoma
+  - CPTAC
+  - AlphaFold
+  - equivalence testing

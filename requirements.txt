@@ -1,0 +1,4 @@
+# Python 3.14.0 (scripts 06 and 21; script 06 also imports three helper files of the SqnPAN code)
+numpy==2.3.5
+pandas==3.1.0
+h5py==3.16.0
